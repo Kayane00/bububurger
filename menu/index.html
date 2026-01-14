@@ -1,0 +1,349 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>タイトル</title>
+<link href="../css/reset.css" rel="stylesheet">
+<link href="../css/style.css" rel="stylesheet">
+<!--jQuery本体-->
+<script src="js/jquery-1.11.2.min.js"></script>
+
+<!--ready関数-->
+<script>
+$(function(){
+
+});
+</script>
+
+</head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p&display=swap" rel="stylesheet">
+
+<body>
+<div class="hk">
+
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <a href="../index.html"><img src="../img/top_hd_rg.png" alt="ロゴ"></a>
+    </div>
+
+    <nav class="nav">
+      <ul>
+        <li><a href="../concept/index.html">Concept</a></li>
+        <li><a href="../menu/index.html">Menu</a></li>
+        <li><a href="../goods/index.html">Goods</a></li>
+        <li><a href="../store/index.html">Store</a></li>
+      </ul>
+    </nav>
+
+    <!-- ハンバーガーメニュー -->
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+
+<!-- Menu セクション -->
+<div class="concept-inner">
+
+<div class="concept-fv">
+  <img src="../img/menu_fv.png" alt="menu FV">
+  <h2 class="concept-title2">Menu</h2>
+</div>
+</div>
+
+  <!-- burger -->
+<section class="food-section">
+  <div class="food-heading">
+    <h2>Burger</h2>
+  </div>
+
+  <div class="menu-slider" data-visible="3">
+    <!-- 左ボタン（CSSで丸い矢印にする） -->
+    <button type="button" class="slider-btn slider-btn-prev" aria-label="前へ">
+      ‹
+    </button>
+
+    <!-- スライドする中身 -->
+    <div class="menu-track">
+      <!-- ここから 6種類分。画像とテキストを好きに差し替えOK -->
+
+      <article class="menu-item">
+        <h3>Cheese burger</h3>
+        <img src="../img/mn_bg1.png" alt="Cheese burger">
+        <p>とろ〜りチーズが主役の<br>定番人気メニューの<br>チーズバーガー</p>
+        <p class="price">¥620</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Fresh burger</h3>
+        <img src="../img/mn_bg2.png" alt="Fresh burger">
+        <p>シャキシャキレタスと<br>トマトでさっぱり食べられる<br>フレッシュバーガー</p>
+        <p class="price">¥640</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Chicken burger</h3>
+        <img src="../img/mn_bg3.png" alt="Chicken burger">
+        <p>サクサク衣のチキンが主役！<br>ボリュームたっぷり<br>男性人気No.1のバーガー</p>
+        <p class="price">¥650</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Pineappl burger</h3>
+        <img src="../img/mn_bg4.png" alt="Pineappl burger">
+        <p>甘酸っぱいパイナップルと<br>濃厚エッグが相性抜群！<br>女性人気No.1のバーガー</p>
+        <p class="price">¥680</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Crispy fish burger</h3>
+        <img src="../img/mn_bg5.png" alt="Crispy fish burger">
+        <p>外はカリカリ中はふわふわ<br>タルタルとチーズが溶け合って<br>クセになる味</p>
+        <p class="price">¥690</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Spicy cheese burger</h3>
+        <img src="../img/mn_bg6.png" alt="Spicy cheese burger">
+        <p>ピリッと刺激的なチリソースが際立つ<br>辛党さんがリピートする<br>ちょっと大人向けの味</p>
+        <p class="price">¥700</p>
+      </article>
+    </div>
+
+    <!-- 右ボタン -->
+    <button type="button" class="slider-btn slider-btn-next" aria-label="次へ">
+      ›
+    </button>
+  </div>
+</section>
+
+  <!-- Side -->
+<section class="food-section">
+  <div class="food-heading">
+    <h2>Side</h2>
+  </div>
+
+  <div class="menu-slider" data-visible="3">
+    <button type="button" class="slider-btn slider-btn-prev" aria-label="前へ">
+      ‹
+    </button>
+
+    <div class="menu-track">
+      <!-- Sideメニュー 6種類分の例 -->
+
+      <article class="menu-item">
+        <h3>Chili cheese dog</h3>
+        <img src="../img/mn_sd1.png" alt="Chili Cheese Dog">
+        <p>パリッとジューシーなソーセージに<br>チリ＆チーズが口の中を幸せにする<br>王道コンビ！</p>
+        <p class="price">¥420</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Cheese fries</h3>
+        <img src="../img/mn_sd2.png" alt="Cheese fries">
+        <p>カリッと揚がったフライドポテトに<br>濃厚チーズとミートソースが<br>満足感抜群！</p>
+        <p class="price">¥380</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Crispy chicken</h3>
+        <img src="../img/mn_sd3.png" alt="Crispy chicken">
+        <p>サクッと軽い衣の中に<br>ジューシーな旨みがじゅわっと広がる<br>大人気のフライドチキン</p>
+        <p class="price">¥430</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Onion rings</h3>
+        <img src="../img/mn_sd4.png" alt="Onion rings">
+        <p>香ばしく揚がった<br>甘みのあるオニオンリング<br>みんなでシェアにもぴったり！</p>
+        <p class="price">¥450</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>French fries</h3>
+        <img src="../img/mn_sd5.png" alt="French fries">
+        <p>シンプルだからこそ美味しい<br>ほくほくポテトのフレンチフライ<br>どんなメニューとも相性抜群！</p>
+        <p class="price">¥360</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Chicken nuggets</h3>
+        <img src="../img/mn_sd6.png" alt="Chicken nuggets">
+        <p>ジューシーな一口サイズのナゲット<br>ソースで味変して楽しめたり<br>セットにもおすすめ</p>
+        <p class="price">¥390</p>
+      </article>
+    </div>
+
+    <button type="button" class="slider-btn slider-btn-next" aria-label="次へ">
+      ›
+    </button>
+  </div>
+</section>
+
+  <!-- drink -->
+<section class="food-section">
+  <div class="food-heading">
+    <h2>Drink</h2>
+  </div>
+
+<div class="menu-slider" data-visible="3">
+    <button type="button" class="slider-btn slider-btn-prev" aria-label="前へ">
+      ‹
+    </button>
+
+    <div class="menu-track">
+      <!-- Sideメニュー 6種類分の例 -->
+
+      <article class="menu-item">
+        <h3>Classic BUBU cola</h3>
+        <img src="../img/mn_dr1.png" alt="Classic BUBU cola">
+        <p>レトロダイナー気分が味わえる<br>すっきり甘めの<br>クラシックコーラ！</p>
+        <p class="price">¥420</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Fresh lime sparkle</h3>
+        <img src="../img/mn_dr2.png" alt="Fresh lime sparkle">
+        <p>ライムの香りがはじける<br>爽快スパークリング<br>どんな季節でもさっぱり</p>
+        <p class="price">¥380</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Creamy iced latte</h3>
+        <img src="../img/mn_dr3.png" alt="Creamy iced latte">
+        <p>コクのあるミルクと<br>エスプレッソの香りが絶妙に溶け合う<br>人気のアイスラテ<br>
+            </p>
+        <p class="price">¥430</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Melon cream float</h3>
+        <img src="../img/mn_dr4.png" alt="Melon cream float">
+        <p>鮮やかなメロンソーダに、<br>まろやかなバニラアイスをのせた<br>
+レトロかわいいクリームフロート！</p>
+        <p class="price">¥450</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Strawberry milk</h3>
+        <img src="../img/mn_dr5.png" alt="Strawberry milk">
+        <p>いちごの甘さをぎゅっと詰め込んだ<br>とろ〜り濃厚なミルクシェイク<br>デザートみたいなご褒美ドリンク</p>
+        <p class="price">¥360</p>
+      </article>
+
+      <article class="menu-item">
+        <h3>Choco frappe</h3>
+        <img src="../img/mn_dr6.png" alt="Choco frappe">
+        <p>コク深いチョコ×ほろ苦いモカの<br>組み合わせがクセになるフラッペ<br>人気の贅沢な一杯</p>
+        <p class="price">¥390</p>
+      </article>
+    </div>
+
+    <button type="button" class="slider-btn slider-btn-next" aria-label="次へ">
+      ›
+    </button>
+</div>
+</section>
+
+</div>
+
+<!-- footer -->
+
+<footer class="footer">
+  <div class="footer-bg-title">BUBU BURGER</div>
+
+  <div class="footer-inner">
+    <!-- 左：ロゴ画像 -->
+    <div class="footer-logo">
+      <a href="index.html"><img src="../img/top_ft_rg.png" alt="BBB"></a>
+    </div>
+
+    <!-- 中央：メニュー -->
+    <ul class="footer-nav">
+      <li><a href="../concept/index.html">Concept</a></li>
+      <li><a href="../menu/index.html">Menu</a></li>
+      <li><a href="../goods/index.html">Goods</a></li>
+      <li><a href="../limited/index.html">Limited</a></li>
+      <li><a href="../news/index.html">News</a></li>
+      <li><a href="../store/index.html">Store</a></li>
+    </ul>
+  </div>
+
+  <!-- コピーライト -->
+  <p class="footer-copy">2025 © BUBU BURGER</p>
+</footer>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const sliders = document.querySelectorAll('.menu-slider');
+
+  sliders.forEach(function (slider) {
+    const track = slider.querySelector('.menu-track');
+    const items = Array.from(track.querySelectorAll('.menu-item'));
+
+    // 何個表示するか（data-visible="3"）
+    const visible = parseInt(slider.dataset.visible, 10) || 3;
+
+    // 左右ボタンを取得（クラスが無くてもフォローする）
+    const prevBtn =
+      slider.querySelector('.slider-btn-prev') ||
+      slider.querySelector('.slider-btn:first-of-type');
+    const nextBtn =
+      slider.querySelector('.slider-btn-next') ||
+      slider.querySelector('.slider-btn:last-of-type');
+
+    if (!prevBtn || !nextBtn) return; // ボタンなかったら何もしない
+
+    const maxStart = items.length - visible; // 6 - 3 = 3
+    let startIndex = 0;
+
+    // ここで「どの3つを表示するか」を決める
+    function render() {
+      items.forEach(function (item, index) {
+        if (index >= startIndex && index < startIndex + visible) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // 右へ（次の3つ）
+    nextBtn.addEventListener('click', function () {
+      if (startIndex >= maxStart) {
+        startIndex = 0;          // 最後まで行ったら先頭へ
+      } else {
+        startIndex += visible;   // 3つ先へ
+      }
+      render();
+    });
+
+    // 左へ（前の3つ）
+    prevBtn.addEventListener('click', function () {
+      if (startIndex <= 0) {
+        startIndex = maxStart;   // 最初から戻ると最後の3つへ
+      } else {
+        startIndex -= visible;   // 3つ戻る
+      }
+      render();
+    });
+
+    // 最初の表示
+    render();
+  });
+});
+</script>
+
+
+</body>
+
+</html>
